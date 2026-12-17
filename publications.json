@@ -1,5 +1,45 @@
 [
   {
+    "slug": "task-sensitive-background-colour",
+    "title": "Background colour as a task-sensitive interface parameter: Divergences among behavioural performance, physiological cost, and user preference",
+    "authors": [
+      "Lina Xu",
+      "Wenan Li",
+      "Xingkai Wang",
+      "Chen Cheng",
+      "Zhenhong Li",
+      "Luwen Yu"
+    ],
+    "year": "2026",
+    "status": "Accepted for publication",
+    "venue": "International Journal of Human-Computer Studies",
+    "details": "",
+    "doi": "",
+    "selected": false,
+    "contribution": "Examines why behavioural performance, physiological cost, and stated preference should be evaluated as distinct signals in adaptive interfaces.",
+    "topics": [
+      "adaptive interfaces",
+      "fNIRS",
+      "eye tracking"
+    ],
+    "project": null,
+    "firstAuthor": true,
+    "image": "paper_ijhcs_figure11.jpeg",
+    "group": "journal",
+    "imageCaption": "Figure 11 · Prospective CPA-informed implementation architecture.",
+    "award": "",
+    "corresponding": false,
+    "metrics": {
+      "jif": "6.0",
+      "jifYear": 2025,
+      "jcrQuartile": "Q1",
+      "jcrDataYear": 2025,
+      "jifSource": "https://shop.elsevier.com/journals/international-journal-of-human-computer-studies/1071-5819",
+      "quartileSource": "https://weber.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=62",
+      "checkedOn": "2026-12-17"
+    }
+  },
+  {
     "slug": "fnirs-eye-tracking-complementarity",
     "title": "Task-sensitive fNIRS–eye-tracking complementarity for adaptive intelligent systems: An attribution–sufficiency diagnostic framework",
     "authors": [
@@ -195,6 +235,11 @@
       "jifSource": "https://medium.com/sigchi/pacmhci-receives-first-impact-factor-b6391fc2fd4e",
       "quartileSource": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
       "checkedOn": "2026-10-27"
+    },
+    "conferenceRank": {
+      "conference": "CSCW",
+      "rank": "CCF-A",
+      "source": "https://www.ccf.org.cn/Academic_Evaluation/HCIAndPC/"
     }
   },
   {
@@ -383,7 +428,12 @@
     "group": "conference",
     "imageCaption": "Research visual from the author-supplied materials for this paper.",
     "award": "",
-    "corresponding": false
+    "corresponding": false,
+    "conferenceRank": {
+      "conference": "CHI",
+      "rank": "CCF-A",
+      "source": "https://www.ccf.org.cn/Academic_Evaluation/HCIAndPC/"
+    }
   },
   {
     "slug": "reminiscence-technologies-review",
@@ -414,7 +464,12 @@
     "group": "conference",
     "imageCaption": "Research visual from the author-supplied materials for this paper.",
     "award": "",
-    "corresponding": false
+    "corresponding": false,
+    "conferenceRank": {
+      "conference": "CHI",
+      "rank": "CCF-A",
+      "source": "https://www.ccf.org.cn/Academic_Evaluation/HCIAndPC/"
+    }
   },
   {
     "slug": "decoding-cognitive-load",
@@ -478,7 +533,12 @@
     "group": "conference",
     "imageCaption": "Research visual from the author-supplied materials for this paper.",
     "award": "",
-    "corresponding": false
+    "corresponding": false,
+    "conferenceRank": {
+      "conference": "ACM Multimedia",
+      "rank": "CCF-A",
+      "source": "https://www.ccf.org.cn/Academic_Evaluation/CGAndMT/"
+    }
   },
   {
     "slug": "comments-pusher",
@@ -542,37 +602,6 @@
     "image": "pub_traits",
     "group": "conference",
     "imageCaption": "Research visual from the author-supplied materials for this paper.",
-    "award": "",
-    "corresponding": false
-  },
-  {
-    "slug": "task-sensitive-background-colour",
-    "title": "Background colour as a task-sensitive interface parameter: Divergences among behavioural performance, physiological cost, and user preference",
-    "authors": [
-      "Lina Xu",
-      "Wenan Li",
-      "Xingkai Wang",
-      "Chen Cheng",
-      "Zhenhong Li",
-      "Luwen Yu"
-    ],
-    "year": "Under review",
-    "status": "Revised manuscript under review",
-    "venue": "International Journal of Human-Computer Studies",
-    "details": "",
-    "doi": "",
-    "selected": false,
-    "contribution": "Examines why behavioural performance, physiological cost, and stated preference should be evaluated as distinct signals in adaptive interfaces.",
-    "topics": [
-      "adaptive interfaces",
-      "fNIRS",
-      "eye tracking"
-    ],
-    "project": null,
-    "firstAuthor": true,
-    "image": "paper_ijhcs_figure11.jpeg",
-    "group": "review",
-    "imageCaption": "Figure 11 · Prospective CPA-informed implementation architecture.",
     "award": "",
     "corresponding": false
   }
