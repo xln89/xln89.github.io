@@ -40,13 +40,20 @@ function renderWorks(projects,category='All'){
  const featured=$('#featured-projects');if(featured)featured.innerHTML=projects.filter(p=>p.kind==='Design'&&p.featured).sort((a,b)=>a.featuredOrder-b.featuredOrder).map(workCard).join('');
  const all=$('#all-projects');if(all){const list=projects.filter(p=>p.kind==='Design'&&(category==='All'||p.category===category));all.innerHTML=list.map(workCard).join('');const counter=$('#archive-count');if(counter)counter.textContent=`${list.length} projects${category==='All'?'':' / '+category}`;}
 }
-const featuredStudents=[{"course": "ui-teaching", "case": "s357", "image": "S357_extra_24", "title": "Icons & Phone-Theme System", "treatment": "blue"}, {"course": "app-teaching", "case": "s142", "image": "student_S142_outcome.png", "title": "Lifestyle & Coffee Discovery", "treatment": "paper"}, {"course": "web-teaching", "case": "s455", "image": "web_duan_bottom", "title": "Fashion Website & Visual Storytelling", "treatment": "paper"}, {"course": "app-teaching", "case": "s031", "image": "student_S031_outcome.jpg", "title": "Photography Community App", "treatment": "charcoal"}, {"course": "ui-teaching", "case": "s412", "image": "student_S412_outcome.jpg", "title": "Illustrated Screen System", "treatment": "lilac portrait"}, {"course": "ui-teaching", "case": "s416", "image": "student_S416_outcome.jpg", "title": "Expressive Screen & Icon Studies", "treatment": "mint portrait"}];
+const featuredStudents=[{"course": "web-teaching", "images": ["web_duan_bottom"], "title": "Fashion Website & Visual Storytelling"}, {"course": "app-teaching", "images": ["student_S142_outcome.png"], "title": "Lifestyle & Coffee Discovery"}, {"course": "ui-teaching", "images": ["student_S412_outcome.jpg", "student_S416_outcome.jpg"], "title": "Illustrated Screen System"}];
 function renderTeaching(projects){
  const root=$('#teaching-cases');if(!root)return;
  root.innerHTML=featuredStudents.map(feature=>{
-  const course=projects.find(p=>p.id===feature.course),student=course?.studentCases.find(c=>c.id===feature.case);
-  if(!student)throw Error('Missing selected student project: '+feature.case);
-  return `<article class="selected-student-card" data-student="${esc(student.id)}"><button type="button" class="selected-student-image ${esc(feature.treatment)}" data-image="${image(feature.image)}" data-caption="${esc(student.student)} · ${esc(feature.title)} · ${esc(course.title)}" aria-label="Enlarge ${esc(feature.title)}"><img src="${image(feature.image)}" alt="${esc(feature.title)} — student project by ${esc(student.student)}" loading="lazy"></button><div class="selected-student-meta"><p>${esc(course.title)}</p><h4>${esc(feature.title)}</h4></div></article>`;
+  const course=projects.find(p=>p.id===feature.course);
+  if(!course)throw Error('Missing course: '+feature.course);
+  const thumbnails=feature.images.map(key=>{
+   const student=course.studentCases.find(c=>c.images.some(([id])=>id===key));
+   if(!student)throw Error('Missing student credit: '+key);
+   const [,description]=student.images.find(([id])=>id===key);
+   const caption=feature.images.length>1?description:student.student+' · '+feature.title;
+   return `<button type="button" class="selected-student-image" data-student="${esc(student.id)}" data-image="${image(key)}" data-caption="${esc(caption)} · ${esc(course.title)}" aria-label="Enlarge ${esc(caption)}"><img src="${image(key)}" alt="${esc(description)}" loading="lazy"></button>`;
+  }).join('');
+  return `<article class="selected-student-card" data-course="${esc(course.id)}"><div class="student-thumbnails${feature.images.length>1?' screens':''}">${thumbnails}</div><div class="selected-student-meta"><p>${esc(course.title)}</p><h4>${esc(feature.title)}</h4></div></article>`;
  }).join('');
  bindViewer();
 }
