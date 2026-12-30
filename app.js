@@ -110,7 +110,7 @@ function renderCv(pubs){$('#page-content').innerHTML=`<div class="cv-summary"><p
     </section>
     <section aria-labelledby="funding-title"><h3 id="funding-title">Research Funding &amp; Mobility</h3>
       <article class="academic-record funding-record"><span class="record-year">2025–26</span><div><p class="record-kicker">RESEARCH CONTRIBUTOR · JUN 2025 – JUN 2026</p><h4>Guangdong Basic and Applied Basic Research Funding</h4><p class="record-date">Project AGP2024M0022</p><p class="record-detail">Contributed to cognitive experiments, multimodal analysis and interpretable modelling.</p></div></article>
-      <article class="academic-record funding-record"><span class="record-year">2026</span><div><p class="record-kicker">CSC FUNDING AWARDED · FORTHCOMING VISIT</p><h4>Visiting PhD Research Practicum</h4><p>UNSW Sydney · Host: Prof. Benjamin Tag</p><p class="record-detail">Human-centred sensing and personalised interaction.</p></div></article>
+      <article class="academic-record funding-record"><span class="record-year">2026</span><div><p class="record-kicker">FORTHCOMING VISIT</p><h4>Visiting Researcher</h4><p>UNSW Sydney</p></div></article>
     </section>
   </div>
   <div class="academic-service"><h3>Academic Service</h3><p>Peer reviewer for ACM CHI, <i>Educational Technology Research and Development</i>, <i>International Journal of Human–Computer Interaction</i> and <i>Journal of Computer Assisted Learning</i>.</p></div>
